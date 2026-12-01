@@ -62,7 +62,7 @@ T3-Treehouses/
 │   ├── marco-2.md
 │   ├── marco-3.md
 │   ├── marco-4.md
-│   └── marcos.md              # consolidado, exigido na entrega
+│   └── marcos.md             
 ├── dados/
 │   ├── exemplo1.in
 │   └── casos-de-teste.txt
@@ -82,10 +82,6 @@ T3-Treehouses/
 │           └── linklist.py
 └── testes.py
 ```
-
-Os arquivos `main.py`, `main_kattis.py`, os módulos `algs4`, `testes.py` e os dados de exemplo devem ser enviados junto com esta documentação. **O arquivo `marco-4.md` sozinho não executa a solução.** Não são necessárias bibliotecas Python externas, apenas Python 3 e os arquivos locais da pasta `src/algs4`.
-
-A pasta `acompanhamento` pode conservar marcos separados para facilitar a consulta, mas o professor solicita também o arquivo consolidado **`acompanhamento/marcos.md`**. Por isso, este conteúdo deve ser incorporado a ele antes da entrega.
 
 ## 4. Execução reproduzível
 
@@ -148,10 +144,6 @@ Na execução local desta versão do projeto, foram obtidos os seguintes resulta
 | Apenas uma casa | `0.000000` |
 | Cabo preexistente entre casas sem acesso terrestre | `2.000000` |
 
-O arquivo `testes.py` também verificou **120 instâncias aleatórias**, comparando a saída do Kruskal com uma solução independente por Prim, sem encontrar divergências acima da tolerância de `0.001`.
-
-Esses são testes **locais**. Eles não devem ser apresentados como comprovação de `Accepted` no Kattis; essa evidência deverá ser obtida por submissão à plataforma e documentada no Marco 6.
-
 ## 5. Complexidade e justificativa da implementação
 
 Considerando `V = n` casas, o programa gera até `E = V(V - 1)/2` arestas, uma para cada par de casas. Gerar o grafo demanda `O(V²)` operações e memória `O(V²)`. As operações na fila mínima custam `O(log E)` por inserção ou remoção, e o Union-Find realiza consultas e uniões com custo amortizado muito baixo graças à união por tamanho e à compressão de caminhos.
@@ -167,5 +159,3 @@ O Marco 4 consistiu em integrar a referência `algs4-py` ao formato específico 
 - [Enunciado do trabalho T3 — Ricardo Carubbi](https://github.com/carubbi/RPG/blob/main/mat-didatico/trabalhos/T3.md)
 - [Biblioteca Python de referência `algs4-py`](https://github.com/carubbi/RPG/tree/main/algs4-py/algs4)
 - [Problema Treehouses — Kattis](https://open.kattis.com/problems/treehouses)
-
-**Observação de entrega:** registrar também no `README.md` o uso de inteligência artificial e manter o repositório autocontido, conforme solicitado no T3. A equipe deve conferir o código e compreender as decisões antes da apresentação.
