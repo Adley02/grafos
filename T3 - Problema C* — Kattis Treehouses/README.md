@@ -8,10 +8,8 @@
 
 ## Integrantes
 
-- Arthur Gomes de Aguiar
-- Guilherme Adley de Souza Batista
-
-> Inserir as matrículas dos integrantes antes da entrega, caso exigidas pela turma.
+- Arthur Gomes de Aguiar - 1810460
+- Guilherme Adley de Souza Batista - 2020670
 
 ## 1. Descrição do problema
 
@@ -88,43 +86,6 @@ A solução mantém a **lógica de seleção do Kruskal**. As adaptações princ
 
 Os arquivos da solução baseados na referência foram organizados de forma compatível com sua interface; não representam uma cópia literal de todos os arquivos originais.
 
-## 5. Estrutura do repositório
-
-Estrutura prevista para a entrega do T3:
-
-```text
-T3-Treehouses/
-├── README.md
-├── acompanhamento/
-│   ├── marcos.md             # consolidado exigido pelo professor
-│   ├── marco-1.md            # opcional: marcos também separados
-│   ├── marco-2.md
-│   ├── marco-3.md
-│   └── marco-4.md
-├── src/
-│   ├── main.py
-│   ├── main_kattis.py
-│   └── algs4/
-│       ├── __init__.py
-│       ├── kruskal_mst.py
-│       ├── min_pq.py
-│       ├── uf.py
-│       ├── edge.py
-│       ├── edge_weighted_graph.py
-│       ├── bag.py
-│       └── utils/
-│           ├── __init__.py
-│           └── linklist.py
-├── dados/
-│   ├── exemplo1.in
-│   ├── entrada_5_casas.txt   # caso didático da apresentação, se adicionado
-│   └── casos-de-teste.txt
-├── testes.py
-└── evidencias/
-    └── accepted.png         # adicionar somente após obter Accepted
-```
-
-> O arquivo `acompanhamento/marcos.md` deve reunir todos os marcos, e a pasta `evidencias/` deve conter a comprovação da submissão quando disponível. Não considere os itens indicados como opcionais ou pendentes como já enviados ao GitHub.
 
 ## 6. Como executar
 
