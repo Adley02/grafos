@@ -258,12 +258,12 @@ def solve(data):
         casas.append((x, y))
 
     # Arestas gratuitas: nao precisamos instalar cabos novos nelas.
-    gratis = set()
+    free = set()
 
     # Os vertices 0, 1, ..., e-1 ja estao conectados via solo.
     # Uma cadeia de e-1 arestas de peso zero e suficiente para representacao.
     for i in range(1, e):
-        gratis.add((i - 1, i))
+        free.add((i - 1, i))
 
     # O Kattis numera casas comecando em 1; Python comeca em 0.
     for _ in range(p):
@@ -271,7 +271,7 @@ def solve(data):
         b = int(next(tokens)) - 1
         if a > b:
             a, b = b, a
-        gratis.add((a, b))
+        free.add((a, b))
 
     grafo = EdgeWeightedGraph(n)
 
@@ -279,7 +279,7 @@ def solve(data):
     # Ligações existentes nao geram novo custo; as demais recebem a distancia.
     for i in range(n):
         for j in range(i + 1, n):
-            if (i, j) in gratis:
+            if (i, j) in free:
                 peso = 0.0
             else:
                 x1, y1 = casas[i]
